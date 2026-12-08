@@ -1,4 +1,4 @@
-function knockback(target: Phaser.GameObjects.GameObject, source: Phaser.GameObjects.GameObject) 
+function knockback(target: Phaser.Physics.Arcade.Sprite, source: Phaser.GameObjects.GameObject) 
 {
     
     if (target.constructor.name != 'Player')
@@ -19,6 +19,7 @@ function knockback(target: Phaser.GameObjects.GameObject, source: Phaser.GameObj
     }
     target.state = 'knocked_back';
     
+
     // Canned damage "animation"
     target.setTint(0xffffff);
     target.scene.tweens.add({
@@ -27,7 +28,7 @@ function knockback(target: Phaser.GameObjects.GameObject, source: Phaser.GameObj
         duration: 1,
         ease: 'Cubic.bounce',
         yoyo: true,
-        repeat: 6,
+        repeat: 1,
         onComplete: () => target.clearTint()
     });
 

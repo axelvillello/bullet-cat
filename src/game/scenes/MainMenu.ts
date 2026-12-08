@@ -17,7 +17,8 @@ export class MainMenu extends Scene
     {
         this.input.setDefaultCursor('url(assets/paw_cursor.cur), pointer');
 
-        this.add.image(512, 384, 'background');
+
+        //this.add.image(512, 384, 'background');
 
         this.add.text(512, 200, 'Bullet-Curtain\n Animals', {
             fontFamily: Settings.font, fontSize: 72, color: '#000000',

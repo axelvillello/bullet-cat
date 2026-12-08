@@ -1,6 +1,6 @@
 class Settings 
 {
-    font = 'Papyrus';
+    font = 'Open Dyslexic';
 }
 
 export default new Settings;

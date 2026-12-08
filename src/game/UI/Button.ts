@@ -13,7 +13,7 @@ function createButton(scene: Phaser.Scene, x: number, y: number, color: number, 
         color: '#ffffff',
         align: 'center',
         fontFamily: font,
-        fontSize: '24px',
+        fontSize: '20px',
     }).setOrigin(0.5);
 
     const container = scene.add.container(x, y, [bg, text]);

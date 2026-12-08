@@ -7,10 +7,11 @@ export class Preloader extends Scene
         super('Preloader');
     }
 
+    
     init ()
     {
         //  We loaded this image in our Boot Scene, so we can display it here
-        this.add.image(512, 384, 'background');
+        //this.add.image(512, 384, 'background');
 
         //  A simple progress bar. This is the outline of the bar.
         this.add.rectangle(512, 384, 468, 32).setStrokeStyle(1, 0xffffff);
@@ -29,8 +30,13 @@ export class Preloader extends Scene
 
     preload ()
     {
-        //  Load the assets for the game - Replace with your own assets
+        //  Set filepath to the assets for the game
         this.load.setPath('assets');
+
+        // Font loading
+        this.load.font('Open Dyslexic', 'fonts/OpenDyslexic-Regular.otf', 'opentype');
+
+        // Load sprites 
         this.load.spritesheet('cat', 'black_2.png', {frameWidth: 31.95, frameHeight: 32});
         this.load.spritesheet('p_bullet1', 'player_bullet_1.png', {frameWidth: 23.8, frameHeight: 17});
         this.load.spritesheet('apathy', 'apathy.png', {frameWidth: 128, frameHeight: 128});
